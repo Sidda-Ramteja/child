@@ -1,0 +1,33 @@
+
+  <link href="child.css" rel="stylesheet"/>
+    <h1>Child Monitoring Service</h1>
+    <h2>Welcome to the Child Monitoring Service</h2>
+    <p>
+        By using this website you can generate a QR code of a child details...
+    By attaching this QR code to the childs' wrist or hip, anyperson who got the kid could
+  scan the QR code and get the details like name of both child & guardian ,mobile number and adress..
+    To generate the QR code first you have to fill up the form given below and submit the details.
+    </p>
+  <center>  <div class="div1">
+        <form>
+            <label>Name of the child:</label>
+            <input type="text" placeholder="enter name" id="child"/><br>
+            <label>Name of the Parent/Gaurdian:</label>
+            <input type="text" placeholder="enter name" id="parent"/><br>
+            <label>Mobile number:</label>
+            <input type="number" placeholder="enter ph.no" id="number"/><br>
+            <label>Adress of the child:</label>
+            <input type="text" placeholder="enter adress" id="adress"/><br>
+            <button type="button" onclick="openbox()">Submit</button>
+        </form>
+    </div></center>
+     <center><div class="div2" id="box">
+      <button type="button" onclick="generateQR()">Generate QR code</button>
+     </div>
+     </center>
+    <center><div class="div3" id="QR"></div></center>
+    <h3>Thank you for visiting our website..</h3>
+    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="child.js"></script>
+
